@@ -1,6 +1,3 @@
 [workspace]
-members = [
-    "esp-hal-smartled",
-    "esp-hal-buzzer",
-]
+members = ["esp-hal-smartled", "esp-hal-buzzer"]
 resolver = "3"
